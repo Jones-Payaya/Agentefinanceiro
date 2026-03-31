@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-50: #f0effe;
+  --color-brand-100: #dddcfd;
+  --color-brand-400: #9d8bf7;
+  --color-brand-500: #7c6af7;
+  --color-brand-600: #6251e8;
+  --color-brand-900: #26215c;
+
+  --color-income: #1D9E75;
+  --color-expense: #E24B4A;
+  --color-warning: #EF9F27;
+  --color-neutral: #888780;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #f8f7f4;
+  color: #1a1a1a;
+}
+
+#root {
+  min-height: 100svh;
+}
+
+@keyframes slide-up {
+  from { transform: translateY(100%); }
+  to { transform: translateY(0); }
+}
+
+@keyframes slide-down {
+  from { opacity: 0; transform: translateY(-12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-slide-up {
+  animation: slide-up 0.3s ease-out;
+}
+
+.animate-slide-down {
+  animation: slide-down 0.25s ease-out;
+}
+
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
